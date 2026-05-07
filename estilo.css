@@ -1,0 +1,198 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.destaque {
+    margin-top: 15px;
+    font-size: 20px; /* maior */
+    font-weight: bold;
+    color: #f6f2f5;
+
+    text-transform: uppercase; /* deixa mais chamativo */
+
+    text-shadow: 
+        0 0 10px #ff00cc,
+        0 0 20px #ff00cc,
+        0 0 40px #ff00cc,
+        0 0 80px #ff00cc;
+
+    animation: piscar 1s infinite alternate;
+}
+
+/* Fundo da página */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: radial-gradient(circle at center, #0a0a0a, #000);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* LINHA NEON NO MEIO */
+body::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #ff0044;
+    box-shadow: 
+        0 0 10px #fa1b4bd5,
+        0 0 20px #fa1b4bd5,
+        0 0 40px #fa1b4bd5;
+    transform: translateY(-50%);
+    z-index: 0;
+}
+
+/* Container principal */
+.container {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    z-index: 1;
+
+    box-shadow: 
+        0 0 10px #ff002b,
+        0 0 30px rgba(255, 0, 204, 0.5);
+
+    backdrop-filter: blur(10px);
+}
+
+/* Título */
+h1 {
+    color: #ff008c;
+    background: rgba(0, 0, 0, 0.8);
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px #ff00cc;
+     animation: aparecerTitulo 15s ease forwards,
+               brilhoTitulo 3.0s infinite alternate,
+               zoomTitulo 5s infinite alternate;
+}
+
+/* Texto */
+p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Input */
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    text-align: center;
+    font-size: 16px;
+
+    background: #fbf7f7;
+    color: #f8f7f7;
+
+    box-shadow: 0 0 10px #050505 inset;
+}
+
+/* Área dos botões */
+button {
+    padding: 10px 15px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    background: transparent;
+
+    border: 2px solid #ff00cc;
+
+    box-shadow: 
+        0 0 10px #ff00cc,
+        inset 0 0 10px #ff00cc;
+
+    transition: 0.3s;
+}
+
+/* Hover nos botões */
+button:hover {
+    background: #fafafa;
+    color: #000;
+    transform: scale(1.05);
+
+    box-shadow: 
+        0 0 20px #ff00cc,
+        0 0 40px #ff00cc;
+}
+
+/* Mensagens */
+#mensagem {
+    margin-top: 15px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #970d0d;
+}
+
+/* Tentativas */
+#tentativas {
+    margin-top: 5px;
+    color: #ccc;
+}
+
+/* Pequena animação no container */
+.container:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* Classe geral para destaque neon */
+.destaque-neon {
+    color: #ff00cc;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+}
+
+/* Input com destaque neon */
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 2px solid #ff00cc;
+    background: #111;
+    color: #fffefe;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    box-shadow: 0 0 10px #ff00cc inset;
+}
+
+
+.maior, .menor {
+    color: #ff00cc;
+    font-weight:normal;
+    text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+}
+
+@keyframes piscar {
+    from {
+        opacity: 0.7;
+        transform: scale(1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+
+
+

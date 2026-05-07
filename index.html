@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de adivinhação</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Jogo de Adivinhação 🔮</h1>
+
+    <!-- CAIXA NOVA -->
+    <div class="regras">
+        <p>🎯 <strong>Bem-vindo ao Jogo de Adivinhação!</strong></p>
+        <p>Eu pensei em um número secreto entre <strong>1 e 100</strong> 🤔</p>
+
+        <p>A cada tentativa:</p>
+
+       <p>Se for <span class="maior">MENOR</span> que o número secreto ⬆️</p>
+       <p>Se for <span class="menor">MAIOR</span> que o número secreto ⬇️</p>
+
+        <p class="destaque"> 🍀 Boa sorte e comece a jogar!</p>
+    </div>
+
+    <input type="number" id="palpite" placeholder="Digite um número">
+
+    <div class="botoes">
+        <button onclick="chutar()">Chutar</button>
+        <button onclick="reiniciarJogo()">Reiniciar</button>
+    </div>
+
+    <p id="mensagem">Faça seu primeiro chute!</p>
+    <p id="tentativas">Tentativas restantes: 10</p>
+    <p id="ranking"></p>
+  </div>
+
+<script src="atividade.js"></script>
+</body>
+</html>
+
+
+
+
